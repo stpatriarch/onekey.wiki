@@ -1,0 +1,1 @@
+Այս դոկումենտացիան կազմված է [WeDocs](https://github.com/stpatriarch/decmans/blob/main/manifests/wedocs_manifest.txt) դեկլարացիայի համաձայն։
