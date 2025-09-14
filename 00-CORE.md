@@ -71,7 +71,7 @@ _OneKeyCore_.**`import_error_handle(self)` &emsp; | &emsp; Գրադարանի Հ
 <br>
 
 
-## **Keygen**
+## **keygen**
 
 <br>
 
